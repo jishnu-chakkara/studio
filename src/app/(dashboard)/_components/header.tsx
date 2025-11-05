@@ -19,6 +19,7 @@ import {
   FlaskConical,
   Pill,
   Settings,
+  PanelLeft,
 } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
@@ -55,6 +56,15 @@ export default function Header() {
         onClick={toggleSidebar}
       >
         <Menu className="h-5 w-5" />
+        <span className="sr-only">Toggle navigation menu</span>
+      </Button>
+      <Button
+        variant="outline"
+        size="icon"
+        className="shrink-0 hidden md:flex"
+        onClick={toggleSidebar}
+      >
+        <PanelLeft className="h-5 w-5" />
         <span className="sr-only">Toggle navigation menu</span>
       </Button>
       <div className="w-full flex-1">
