@@ -30,6 +30,7 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import { Badge } from "@/components/ui/badge";
+import { IncomeExpenseChart } from "./_components/income-expense-chart";
 
 const recentAppointments = [
     { name: "Liam Johnson", doctor: "Dr. Chen", time: "9:00 AM", status: "Confirmed" },
@@ -134,8 +135,9 @@ export default function Dashboard() {
         </Card>
         <DailyAppointmentsChart />
       </div>
-      <div className="grid gap-4 md:gap-8 lg:grid-cols-1">
+      <div className="grid gap-4 md:gap-8 lg:grid-cols-2">
          <DepartmentRevenueChart />
+         <IncomeExpenseChart />
       </div>
     </>
   );
